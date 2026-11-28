@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Discover your next favorite game at IMRAN SPIDERMAN Gaming. Explore action, racing, football, adventure and puzzle games.">
+  <title>IMRAN SPIDERMAN — Gaming Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="IMRAN SPIDERMAN home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-name">IMRAN <b>SPIDERMAN</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#games">Games</a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#games">PLAY NOW <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> YOUR NEXT LEVEL STARTS HERE</p>
+        <h1>WELCOME TO<br><span>IMRAN SPIDERMAN</span><br>GAMING<span class="title-period">.</span></h1>
+        <p class="hero-copy">A universe of fast-paced action, wild adventures, and games worth staying up for. Pick your next obsession.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#games">EXPLORE GAMES <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about"><span class="play-icon" aria-hidden="true">▶</span> WHAT'S THIS ALL ABOUT?</a>
+        </div>
+        <div class="hero-stats" aria-label="Game library highlights">
+          <div><strong>05</strong><span>GENRES</span></div>
+          <i></i>
+          <div><strong>10+</strong><span>GAMES TO FIND</span></div>
+          <i></i>
+          <div><strong>∞</strong><span>WAYS TO PLAY</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Original neon city illustration">
+        <div class="art-sun"></div>
+        <div class="art-web web-one"></div>
+        <div class="art-web web-two"></div>
+        <div class="city city-back"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="city city-front"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="hero-character">
+          <span class="character-head"><i></i><i></i></span>
+          <span class="character-body"></span>
+          <span class="character-arm arm-left"></span>
+          <span class="character-arm arm-right"></span>
+          <span class="character-leg leg-left"></span>
+          <span class="character-leg leg-right"></span>
+          <span class="character-cape"></span>
+        </div>
+        <span class="art-label">SWING INTO<br><b>YOUR NEXT GAME</b></span>
+      </div>
+      <a class="scroll-cue" href="#games"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="games-section section-wrap" id="games">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE ARCADE</p>
+          <h2>FIND YOUR <span>GAME.</span></h2>
+        </div>
+        <p class="section-intro">From high-speed thrills to brain-bending puzzles, there's a new favorite waiting for you.</p>
+      </div>
+
+      <div class="game-tools">
+        <div class="filter-list" role="group" aria-label="Filter games by category">
+          <button class="filter-chip active" type="button" data-filter="All">All games <span>10</span></button>
+          <button class="filter-chip" type="button" data-filter="Action">Action</button>
+          <button class="filter-chip" type="button" data-filter="Racing">Racing</button>
+          <button class="filter-chip" type="button" data-filter="Football">Football</button>
+          <button class="filter-chip" type="button" data-filter="Adventure">Adventure</button>
+          <button class="filter-chip" type="button" data-filter="Puzzle">Puzzle</button>
+        </div>
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="game-search" type="search" placeholder="Search games..." autocomplete="off" aria-label="Search games">
+          <kbd>⌕</kbd>
+        </label>
+      </div>
+
+      <div class="results-line" aria-live="polite">
+        <span id="results-count">SHOWING <b>10</b> GAMES</span>
+        <span>HAND-PICKED FOR YOUR NEXT SESSION <span class="sparkle">✳</span></span>
+      </div>
+
+      <div class="game-grid" id="game-grid">
+        <article class="game-card" data-category="Action" data-title="Neon Strike">
+          <div class="game-art art-neon" role="img" aria-label="Neon Strike cyberpunk city game artwork">
+            <span class="art-tag">HOT</span><span class="art-number">01</span><div class="neon-moon"></div><div class="neon-silhouette"></div><span class="image-title">NEON<br>STRIKE</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">ACTION</span><h3>Neon Strike</h3></div><a class="play-button" href="https://www.crazygames.com/t/action" target="_blank" rel="noopener noreferrer" aria-label="Play action games like Neon Strike">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Racing" data-title="Velocity Rush">
+          <div class="game-art art-velocity" role="img" aria-label="Velocity Rush racing game artwork">
+            <span class="art-number">02</span><div class="speed-lines"></div><div class="race-car"></div><span class="image-title">VELOCITY<br>RUSH</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">RACING</span><h3>Velocity Rush</h3></div><a class="play-button" href="https://www.crazygames.com/t/racing" target="_blank" rel="noopener noreferrer" aria-label="Play racing games like Velocity Rush">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Football" data-title="Street Legends">
+          <div class="game-art art-street" role="img" aria-label="Street Legends football game artwork">
+            <span class="art-number">03</span><div class="stadium-lights"></div><div class="football"></div><span class="image-title">STREET<br>LEGENDS</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">FOOTBALL</span><h3>Street Legends</h3></div><a class="play-button" href="https://www.crazygames.com/t/football" target="_blank" rel="noopener noreferrer" aria-label="Play football games like Street Legends">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Adventure" data-title="Wild Frontier">
+          <div class="game-art art-frontier" role="img" aria-label="Wild Frontier adventure game artwork">
+            <span class="art-number">04</span><div class="frontier-sun"></div><div class="mountain"></div><span class="image-title">WILD<br>FRONTIER</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">ADVENTURE</span><h3>Wild Frontier</h3></div><a class="play-button" href="https://www.crazygames.com/t/adventure" target="_blank" rel="noopener noreferrer" aria-label="Play adventure games like Wild Frontier">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Puzzle" data-title="Mind Maze">
+          <div class="game-art art-maze" role="img" aria-label="Mind Maze puzzle game artwork">
+            <span class="art-number">05</span><div class="maze-pattern"></div><span class="image-title">MIND<br>MAZE</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">PUZZLE</span><h3>Mind Maze</h3></div><a class="play-button" href="https://www.crazygames.com/t/puzzle" target="_blank" rel="noopener noreferrer" aria-label="Play puzzle games like Mind Maze">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Action" data-title="Shadow Protocol">
+          <div class="game-art art-shadow" role="img" aria-label="Shadow Protocol action game artwork">
+            <span class="art-number">06</span><div class="shadow-glow"></div><div class="shadow-figure"></div><span class="image-title">SHADOW<br>PROTOCOL</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">ACTION</span><h3>Shadow Protocol</h3></div><a class="play-button" href="https://www.crazygames.com/t/action" target="_blank" rel="noopener noreferrer" aria-label="Play action games like Shadow Protocol">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Racing" data-title="Turbo District">
+          <div class="game-art art-turbo" role="img" aria-label="Turbo District racing game artwork">
+            <span class="art-number">07</span><div class="turbo-track"></div><div class="turbo-car"></div><span class="image-title">TURBO<br>DISTRICT</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">RACING</span><h3>Turbo District</h3></div><a class="play-button" href="https://www.crazygames.com/t/racing" target="_blank" rel="noopener noreferrer" aria-label="Play racing games like Turbo District">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Football" data-title="Final Whistle">
+          <div class="game-art art-whistle" role="img" aria-label="Final Whistle football game artwork">
+            <span class="art-number">08</span><div class="whistle-net"></div><div class="whistle-ball"></div><span class="image-title">FINAL<br>WHISTLE</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">FOOTBALL</span><h3>Final Whistle</h3></div><a class="play-button" href="https://www.crazygames.com/t/football" target="_blank" rel="noopener noreferrer" aria-label="Play football games like Final Whistle">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Adventure" data-title="Lost in Orbit">
+          <div class="game-art art-orbit" role="img" aria-label="Lost in Orbit adventure game artwork">
+            <span class="art-number">09</span><div class="orbit-planet"></div><div class="orbit-ship"></div><span class="image-title">LOST IN<br>ORBIT</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">ADVENTURE</span><h3>Lost in Orbit</h3></div><a class="play-button" href="https://www.crazygames.com/t/adventure" target="_blank" rel="noopener noreferrer" aria-label="Play adventure games like Lost in Orbit">PLAY NOW <span>↗</span></a></div>
+        </article>
+        <article class="game-card" data-category="Puzzle" data-title="Color Theory">
+          <div class="game-art art-color" role="img" aria-label="Color Theory puzzle game artwork">
+            <span class="art-number">10</span><div class="color-shapes"><i></i><i></i><i></i></div><span class="image-title">COLOR<br>THEORY</span>
+          </div>
+          <div class="game-info"><div><span class="game-category">PUZZLE</span><h3>Color Theory</h3></div><a class="play-button" href="https://www.crazygames.com/t/puzzle" target="_blank" rel="noopener noreferrer" aria-label="Play puzzle games like Color Theory">PLAY NOW <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No games found. Try another title or category.</p>
+    </section>
+
+    <section class="about-strip" id="about">
+      <div class="about-mark" aria-hidden="true"><span class="brand-mark"><span></span><span></span><span></span></span></div>
+      <div><p class="eyebrow">LEVEL UP YOUR FREE TIME</p><h2>GOOD GAMES.<br><span>GREAT STORIES.</span></h2></div>
+      <p class="about-copy">IMRAN SPIDERMAN is your launchpad for discovering something new to play. Browse the collection, find your vibe, and jump straight into free-to-play games across the web.</p>
+      <a class="button button-outline" href="#games">FIND YOUR NEXT GAME <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">IMRAN <b>SPIDERMAN</b></span></a>
+    <p>BUILT FOR PLAYERS. MADE FOR THE NEXT LEVEL.</p>
+    <span class="copyright">© <span id="year"></span> IMRAN SPIDERMAN</span>
+  </footer>
+</body>
+</html>
